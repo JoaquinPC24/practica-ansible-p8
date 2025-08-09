@@ -1,0 +1,15 @@
+# Ignorar archivos temporales
+*.log
+*.tmp
+*.swp
+
+# Ignorar carpeta de Python
+__pycache__/
+*.pyc
+
+# Ignorar dependencias de Node
+node_modules/
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
